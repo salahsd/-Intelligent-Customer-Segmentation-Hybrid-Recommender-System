@@ -1,0 +1,49 @@
+# ── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────
+.venv/
+venv/
+env/
+
+# ── Environment variables ──────────────────────
+.env
+
+# ── Raw data (too large for Git) ───────────────
+data/raw/*.csv
+data/processed/*.csv
+
+# ── Database files ─────────────────────────────
+*.db
+*.sqlite3
+
+# ── Model artifacts ────────────────────────────
+models/*.joblib
+models/*.pkl
+
+# ── IDE / Editor ───────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Jupyter checkpoints ────────────────────────
+.ipynb_checkpoints/
+
+# ── OS files ───────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Docker volumes ─────────────────────────────
+postgres_data/
+redis_data/
+
+# ── Logs ───────────────────────────────────────
+logs/
+*.log
